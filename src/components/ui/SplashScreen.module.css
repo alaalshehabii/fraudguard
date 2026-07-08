@@ -1,0 +1,114 @@
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(1100px 600px at 50% -10%, rgba(46,166,223,0.20), transparent 60%),
+    linear-gradient(160deg, #0c2144 0%, #0a1b33 55%, #06101f 100%);
+  color: #fff;
+  opacity: 1;
+  transition: opacity 0.55s ease;
+}
+.splash.fading { opacity: 0; pointer-events: none; }
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  animation: fs-fade-up 0.6s ease both;
+}
+
+/* ── Shield mark with pulse rings ── */
+.markWrap {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  border: 2px solid rgba(46,166,223,0.55);
+  animation: fs-pulse-ring 2.4s ease-out infinite;
+}
+.mark {
+  width: 84px;
+  height: 84px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: linear-gradient(145deg, #2ea6df, #1b4a86);
+  box-shadow: 0 12px 40px rgba(46,166,223,0.4), inset 0 1px 0 rgba(255,255,255,0.3);
+}
+
+/* ── Brand ── */
+.brandBlock { text-align: center; }
+.brand {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  background: linear-gradient(90deg, #ffffff, #9bd8f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.brandAr {
+  font-family: var(--font-ar);
+  font-size: 15px;
+  color: rgba(255,255,255,0.72);
+  margin-top: 2px;
+  direction: rtl;
+}
+.tagline {
+  font-size: 12.5px;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 0.02em;
+}
+
+/* ── Progress line ── */
+.track {
+  margin-top: 6px;
+  width: 220px;
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(255,255,255,0.12);
+  overflow: hidden;
+  position: relative;
+}
+.bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  width: 25%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, transparent, #2ea6df, #34d399, transparent);
+  animation: fs-bar 1.1s ease-in-out infinite;
+}
+.loading {
+  font-size: 11.5px;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.03em;
+}
+
+/* ── Footer ── */
+.footer {
+  position: absolute;
+  bottom: 26px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 0.04em;
+}
+.dot { width: 3px; height: 3px; border-radius: 50%; background: rgba(255,255,255,0.35); }

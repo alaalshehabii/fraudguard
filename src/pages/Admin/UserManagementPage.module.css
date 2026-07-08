@@ -1,0 +1,55 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+
+.addBtn {
+  display:flex; align-items:center; gap:6px;
+  padding:8px 16px; background:var(--primary-600); color:#fff;
+  border:none; border-radius:8px; font-size:13px; font-weight:500;
+  cursor:pointer; transition:background 0.15s;
+}
+.addBtn:hover { background: var(--primary-700); }
+
+.toolbar { display:flex; align-items:center; gap:12px; padding:14px 20px; border-bottom:1px solid var(--gray-100); }
+.searchBox { flex:1; position:relative; display:flex; align-items:center; }
+.searchIcon { position:absolute; left:10px; color:var(--gray-400); pointer-events:none; }
+.searchInput { width:100%; padding:8px 12px 8px 32px; border:1px solid var(--gray-200); border-radius:8px; font-size:13px; color:var(--text); background:var(--gray-50); outline:none; }
+.searchInput::placeholder { color:var(--text-subtle); }
+.searchInput:focus { border-color:var(--primary-500); background:var(--surface); }
+.count { font-size:12px; color:var(--gray-500); white-space:nowrap; }
+
+.table { width:100%; border-collapse:collapse; }
+.th { padding:10px 16px; text-align:left; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.04em; color:var(--gray-500); background:var(--gray-50); border-bottom:1px solid var(--gray-200); }
+.td { padding:13px 16px; border-bottom:1px solid var(--gray-100); font-size:13px; color:var(--gray-700); vertical-align:middle; }
+.row:hover { background:var(--gray-50); }
+.row:last-child .td { border-bottom:none; }
+
+.userCell { display:flex; align-items:center; gap:10px; }
+.avatar { width:34px; height:34px; border-radius:50%; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.userName { font-size:13px; font-weight:500; color:var(--gray-800); }
+.userSub  { font-size:11px; color:var(--gray-500); }
+
+.roleBadge   { padding:2px 9px; border-radius:20px; font-size:11px; font-weight:600; text-transform:capitalize; }
+.activeBadge { background:var(--success-soft); color:var(--success-strong); padding:2px 9px; border-radius:20px; font-size:11px; font-weight:600; }
+.inactiveBadge { background:var(--danger-soft); color:var(--danger-strong); padding:2px 9px; border-radius:20px; font-size:11px; font-weight:600; }
+
+.actionBtns { display:flex; align-items:center; gap:8px; }
+.editBtn    { background:var(--gray-100); border:none; border-radius:6px; padding:6px; cursor:pointer; color:var(--gray-600); transition:background 0.12s; }
+.editBtn:hover { background:var(--gray-200); }
+.disableBtn { background:none; border:none; cursor:pointer; color:var(--danger); }
+.enableBtn  { background:none; border:none; cursor:pointer; color:var(--success); }
+.editBtn:disabled, .disableBtn:disabled, .enableBtn:disabled { opacity:0.35; cursor:not-allowed; }
+.editBtn:disabled:hover { background:var(--gray-100); }
+
+/* Modal */
+.modalOverlay { position:fixed; inset:0; background:rgba(0,0,0,0.4); z-index:300; display:flex; align-items:center; justify-content:center; padding:16px; }
+.modal { background:var(--surface); border-radius:14px; padding:28px; width:100%; max-width:440px; box-shadow:0 20px 60px rgba(0,0,0,0.15); }
+.modalTitle { font-size:17px; font-weight:700; color:var(--gray-900); margin-bottom:20px; }
+.modalForm { display:flex; flex-direction:column; gap:14px; }
+.field { display:flex; flex-direction:column; gap:5px; }
+.label { font-size:12px; font-weight:500; color:var(--gray-600); }
+.input { padding:9px 12px; border:1px solid var(--gray-200); border-radius:8px; font-size:13px; color:var(--gray-800); outline:none; transition:border-color 0.15s; }
+.input:focus { border-color:var(--primary-500); }
+.modalBtns { display:flex; gap:10px; margin-top:4px; }
+.cancelBtn { flex:1; padding:9px; border:1px solid var(--gray-200); background:var(--surface); border-radius:8px; font-size:13px; cursor:pointer; }
+.cancelBtn:hover { background:var(--gray-50); }
+.saveBtn { flex:1; padding:9px; background:var(--primary-600); color:#fff; border:none; border-radius:8px; font-size:13px; font-weight:600; cursor:pointer; }
+.saveBtn:hover { background:var(--primary-700); }

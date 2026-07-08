@@ -1,0 +1,39 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-body);
+  position: relative;
+}
+
+.overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 99;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  margin-left: 240px;
+  transition: margin-left 0.25s ease;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: 24px;
+  overflow-x: hidden;
+}
+
+@media (max-width: 1024px) {
+  .body { margin-left: 0; }
+  .overlay { display: block; }
+}
+
+@media (max-width: 640px) {
+  .main { padding: 16px; }
+}

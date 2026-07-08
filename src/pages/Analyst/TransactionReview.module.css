@@ -1,0 +1,19 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+
+/* Import CSV button */
+.importBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--navy-600), var(--primary));
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(27,74,134,0.28);
+  transition: filter 0.15s;
+}
+.importBtn:hover { filter: brightness(1.08); }

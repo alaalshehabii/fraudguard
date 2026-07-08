@@ -1,0 +1,226 @@
+.wrapper {
+  background: var(--bg-card);
+  border: 1px solid var(--gray-200);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* ── Toolbar ── */
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--gray-100);
+  flex-wrap: wrap;
+}
+
+.searchBox {
+  flex: 1;
+  min-width: 200px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 10px;
+  color: var(--gray-400);
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 8px 12px 8px 32px;
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--gray-800);
+  background: var(--gray-50);
+  outline: none;
+  transition: border-color 0.15s, background 0.15s;
+}
+.searchInput:focus {
+  border-color: var(--primary-500);
+  background: var(--surface);
+}
+.searchInput::placeholder { color: var(--gray-400); }
+
+.filterToggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid var(--gray-200);
+  background: var(--bg-card);
+  color: var(--gray-600);
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.12s;
+}
+.filterToggle:hover { background: var(--gray-50); }
+.filterToggleActive { background: var(--primary-50); border-color: var(--primary-200); color: var(--primary-600); }
+
+/* ── Filter row ── */
+.filterRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  padding: 14px 20px;
+  background: var(--gray-50);
+  border-bottom: 1px solid var(--gray-100);
+  flex-wrap: wrap;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.filterLabel {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gray-500);
+}
+
+.select {
+  padding: 7px 10px;
+  border: 1px solid var(--gray-200);
+  border-radius: 7px;
+  font-size: 13px;
+  color: var(--gray-700);
+  background: var(--surface);
+  cursor: pointer;
+  outline: none;
+  min-width: 130px;
+}
+.select:focus { border-color: var(--primary-500); }
+
+.clearBtn {
+  padding: 7px 14px;
+  border: 1px solid var(--gray-200);
+  background: var(--surface);
+  color: var(--gray-600);
+  border-radius: 7px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.12s;
+  height: 32px;
+  align-self: flex-end;
+}
+.clearBtn:hover { background: var(--gray-100); }
+
+/* ── Count bar ── */
+.countBar {
+  padding: 8px 20px;
+  font-size: 12px;
+  color: var(--gray-500);
+  background: var(--gray-50);
+  border-bottom: 1px solid var(--gray-100);
+}
+
+/* ── Table ── */
+.tableWrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.th {
+  padding: 11px 14px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--gray-500);
+  background: var(--gray-50);
+  border-bottom: 1px solid var(--gray-200);
+  white-space: nowrap;
+}
+
+.sortable {
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.sortable:hover { color: var(--gray-700); }
+
+.td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--gray-100);
+  font-size: 13px;
+  color: var(--gray-700);
+  vertical-align: middle;
+}
+
+.row { transition: background 0.1s; }
+.row:hover { background: var(--gray-50); }
+.row:last-child .td { border-bottom: none; }
+
+.txnId {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  color: var(--primary-600);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.customerName { font-weight: 500; color: var(--gray-800); }
+.customerSub  { font-size: 11px; color: var(--gray-400); margin-top: 1px; }
+
+.merchant  { font-weight: 500; color: var(--gray-700); }
+.category  { font-size: 11px; color: var(--gray-400); margin-top: 1px; }
+
+.amount { font-weight: 600; color: var(--gray-900); white-space: nowrap; }
+
+.riskCell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.riskScore {
+  font-size: 11px;
+  color: var(--gray-500);
+}
+
+.date { white-space: nowrap; color: var(--gray-500); font-size: 12px; }
+
+.viewBtn {
+  padding: 5px 12px;
+  background: var(--primary-50);
+  color: var(--primary-600);
+  border: 1px solid var(--primary-200);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.12s;
+  white-space: nowrap;
+}
+.viewBtn:hover { background: var(--primary-100); }
+
+/* Clickable customer name → Customer 360 */
+.customerLink {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+  text-align: left;
+}
+.customerLink:hover { text-decoration: underline; }

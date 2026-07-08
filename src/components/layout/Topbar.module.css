@@ -1,0 +1,250 @@
+.topbar {
+  height: 62px;
+  background: var(--topbar-bg);
+  backdrop-filter: saturate(1.4) blur(14px);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom: 1px solid var(--topbar-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  gap: 16px;
+}
+
+/* ── Left ── */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.menuBtn {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--gray-600);
+  padding: 6px;
+  border-radius: 6px;
+  transition: background 0.15s;
+  flex-shrink: 0;
+}
+.menuBtn:hover { background: var(--gray-100); }
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+.crumbItem { display: flex; align-items: center; gap: 2px; }
+.crumbSep  { color: var(--gray-400); font-size: 13px; margin: 0 2px; }
+
+.crumb {
+  font-size: 13px;
+  color: var(--gray-500);
+}
+
+.crumbActive {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-800);
+}
+
+/* ── Right ── */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.iconBtn {
+  position: relative;
+  background: none;
+  border: none;
+  color: var(--gray-500);
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  transition: background 0.15s, color 0.15s;
+}
+.iconBtn:hover { background: var(--gray-100); color: var(--gray-700); }
+
+.notifDot {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 7px;
+  height: 7px;
+  background: var(--danger);
+  border-radius: 50%;
+  border: 1.5px solid var(--surface);
+  box-shadow: 0 0 0 2px var(--danger-soft);
+}
+
+/* ── Profile ── */
+.profileWrapper { position: relative; }
+
+.profileBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  padding: 5px 10px 5px 6px;
+  cursor: pointer;
+  color: var(--gray-700);
+  transition: background 0.15s, border-color 0.15s;
+}
+.profileBtn:hover { background: var(--gray-50); border-color: var(--gray-300); }
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, var(--primary-500), var(--primary-700));
+  color: #fff;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.userName {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.chevronOpen { transform: rotate(180deg); transition: transform 0.2s; }
+
+/* ── Dropdown ── */
+.menuBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 230px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  z-index: 201;
+  overflow: hidden;
+  animation: dropIn 0.15s ease;
+}
+
+@keyframes dropIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.dropdownHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+}
+
+.dropdownAvatar {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, var(--primary-500), var(--primary-700));
+  color: #fff;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dropdownName  { font-size: 13px; font-weight: 600; color: var(--gray-800); }
+.dropdownEmail { font-size: 11px; color: var(--gray-500); margin-top: 1px; }
+
+.dropdownDivider { height: 1px; background: var(--gray-100); }
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 16px;
+  background: none;
+  border: none;
+  color: var(--gray-700);
+  font-size: 13px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.12s;
+}
+.dropdownItem:hover { background: var(--gray-50); }
+
+.dropdownItemDanger { color: var(--danger); }
+.dropdownItemDanger:hover { background: var(--danger-soft); }
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .menuBtn { display: flex; }
+}
+
+@media (max-width: 480px) {
+  .topbar { padding: 0 16px; }
+  .userName { display: none; }
+}
+
+/* ── View-as role switcher ── */
+.roleSwitch {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface-2);
+}
+.roleSwitchLabel {
+  font-size: 10.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-subtle);
+  padding: 0 6px 0 4px;
+}
+.roleBtn {
+  border: none;
+  background: none;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.roleBtn:hover { color: var(--text); }
+.roleBtnActive {
+  background: var(--primary);
+  color: #fff;
+}
+.roleBtnActive:hover { color: #fff; }
+
+@media (max-width: 720px) {
+  .roleSwitch { display: none; }
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="900" viewBox="0 0 1180 900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1180" height="900" fill="#ffffff"/>
+<text x="590" y="40" text-anchor="middle" font-size="24" font-weight="bold" fill="#0f6b63">FraudGuard — Use Case Diagram</text>
+<rect x="300" y="70" width="580" height="800" rx="14" fill="#fbfaf7" stroke="#0f6b63" stroke-width="1.6"/>
+<text x="590.0" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f3d3a">FraudGuard System</text>
+<line x1="117" y1="328" x2="374" y2="144" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="117" y1="328" x2="361" y2="210" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="117" y1="328" x2="352" y2="275" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="117" y1="328" x2="317" y2="339" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="117" y1="328" x2="305" y2="404" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="117" y1="328" x2="369" y2="469" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="117" y1="328" x2="618" y2="272" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="117" y1="328" x2="609" y2="339" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="117" y1="328" x2="643" y2="407" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="117" y1="328" x2="637" y2="474" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="117" y1="328" x2="632" y2="541" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="1063" y1="328" x2="514" y2="138" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="1063" y1="328" x2="797" y2="612" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="1063" y1="328" x2="826" y2="680" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="1063" y1="328" x2="520" y2="687" stroke="#b7bdb2" stroke-width="1.2"/>
+<line x1="1063" y1="328" x2="861" y2="275" stroke="#b7bdb2" stroke-width="1.2"/>
+<ellipse cx="440" cy="130" rx="78" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="440" y="134.5" text-anchor="middle" font-size="13.5" fill="#123330">Log in</text>
+<ellipse cx="440" cy="200" rx="85" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="440" y="204.5" text-anchor="middle" font-size="13.5" fill="#123330">View dashboard</text>
+<ellipse cx="440" cy="270" rx="89" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="440" y="274.5" text-anchor="middle" font-size="13.5" fill="#123330">Work case queue</text>
+<ellipse cx="440" cy="340" rx="123" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="440" y="344.5" text-anchor="middle" font-size="13.5" fill="#123330">Investigate transaction</text>
+<ellipse cx="440" cy="410" rx="139" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="440" y="414.5" text-anchor="middle" font-size="13.5" fill="#123330">Approve / Reject / Escalate</text>
+<ellipse cx="440" cy="480" rx="78" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="440" y="484.5" text-anchor="middle" font-size="13.5" fill="#123330">Add notes</text>
+<ellipse cx="740" cy="270" rx="123" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="740" y="274.5" text-anchor="middle" font-size="13.5" fill="#123330">Watchlist / quick-block</text>
+<ellipse cx="740" cy="340" rx="131" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="740" y="344.5" text-anchor="middle" font-size="13.5" fill="#123330">Import transactions (CSV)</text>
+<ellipse cx="740" cy="410" rx="97" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="740" y="414.5" text-anchor="middle" font-size="13.5" fill="#123330">View Customer 360</text>
+<ellipse cx="740" cy="480" rx="106" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="740" y="484.5" text-anchor="middle" font-size="13.5" fill="#123330">Generate PDF report</text>
+<ellipse cx="740" cy="550" rx="114" ry="26" fill="#e6f1ee" stroke="#7fb8ae" stroke-width="1.5"/>
+<text x="740" y="554.5" text-anchor="middle" font-size="13.5" fill="#123330">Set customer standing</text>
+<ellipse cx="740" cy="630" rx="78" ry="26" fill="#f6ecd6" stroke="#d6b877" stroke-width="1.5"/>
+<text x="740" y="634.5" text-anchor="middle" font-size="13.5" fill="#123330">Manage users</text>
+<ellipse cx="740" cy="700" rx="131" ry="26" fill="#f6ecd6" stroke="#d6b877" stroke-width="1.5"/>
+<text x="740" y="704.5" text-anchor="middle" font-size="13.5" fill="#123330">Configure detection rules</text>
+<ellipse cx="440" cy="700" rx="93" ry="26" fill="#f6ecd6" stroke="#d6b877" stroke-width="1.5"/>
+<text x="440" y="704.5" text-anchor="middle" font-size="13.5" fill="#123330">Review audit log</text>
+<circle cx="95" cy="300" r="15" fill="none" stroke="#0f6b63" stroke-width="2.4"/>
+<line x1="95" y1="315" x2="95" y2="352" stroke="#0f6b63" stroke-width="2.4"/>
+<line x1="73" y1="328" x2="117" y2="328" stroke="#0f6b63" stroke-width="2.4"/>
+<line x1="95" y1="352" x2="77" y2="380" stroke="#0f6b63" stroke-width="2.4"/>
+<line x1="95" y1="352" x2="113" y2="380" stroke="#0f6b63" stroke-width="2.4"/>
+<text x="95" y="400" text-anchor="middle" font-size="14" font-weight="500" fill="#0f6b63">Fraud Analyst</text>
+<circle cx="1085" cy="300" r="15" fill="none" stroke="#b7791f" stroke-width="2.4"/>
+<line x1="1085" y1="315" x2="1085" y2="352" stroke="#b7791f" stroke-width="2.4"/>
+<line x1="1063" y1="328" x2="1107" y2="328" stroke="#b7791f" stroke-width="2.4"/>
+<line x1="1085" y1="352" x2="1067" y2="380" stroke="#b7791f" stroke-width="2.4"/>
+<line x1="1085" y1="352" x2="1103" y2="380" stroke="#b7791f" stroke-width="2.4"/>
+<text x="1085" y="400" text-anchor="middle" font-size="14" font-weight="500" fill="#b7791f">Administrator</text>
+<ellipse cx="320" cy="860" rx="14" ry="9" fill="#e6f1ee" stroke="#7fb8ae"/>
+<text x="342" y="864" font-size="12" fill="#5b6357">Analyst use case</text>
+<ellipse cx="500" cy="860" rx="14" ry="9" fill="#f6ecd6" stroke="#d6b877"/>
+<text x="522" y="864" font-size="12" fill="#5b6357">Admin use case</text>
+<text x="660" y="864" font-size="12" fill="#5b6357">— line = actor uses the feature</text>
+</svg>

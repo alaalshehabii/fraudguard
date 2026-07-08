@@ -1,0 +1,13 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.pending   { background: var(--warning-soft); color: var(--warning-strong); }
+.approved  { background: var(--success-soft); color: var(--success-strong); }
+.rejected  { background: var(--danger-soft); color: var(--danger-strong); }
+.escalated { background: var(--info-soft); color: var(--info-strong); }

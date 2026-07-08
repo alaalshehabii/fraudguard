@@ -1,0 +1,12 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  gap: 10px;
+  text-align: center;
+}
+.icon    { color: var(--gray-300); }
+.title   { font-size: 15px; font-weight: 600; color: var(--gray-500); }
+.message { font-size: 13px; color: var(--gray-400); }

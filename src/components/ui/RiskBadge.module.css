@@ -1,0 +1,14 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 0.03em;
+}
+.low      { background: var(--success-soft); color: var(--success-strong); }
+.medium   { background: var(--warning-soft); color: var(--warning-strong); }
+.high     { background: var(--danger-soft); color: var(--danger-strong); }
+.critical { background: var(--critical-soft); color: var(--critical-strong); }

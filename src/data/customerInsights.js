@@ -20,7 +20,10 @@ export function applyStanding(txns, standing) {
     if (!tier || tier === 'normal') return t;
     const meta = TIERS[tier];
     if (!meta || !meta.delta) return { ...t, customerTier: tier };
-    const score = Math.max(0, Math.min(100, t.riskScore + meta.delta));
+    let score = Math.max(0, Math.min(100, t.riskScore + meta.delta));
+    // A hard blocklist match is absolute: customer standing can never pull a
+    // blocklisted transaction below the Critical band.
+    if (t.watchHit === 'block') score = Math.max(score, 92);
     const flags = t.fraudIndicators.filter(f => f !== 'No active fraud signals');
     flags.push(`${meta.label} customer`);
     return {

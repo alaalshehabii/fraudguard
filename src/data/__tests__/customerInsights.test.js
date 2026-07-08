@@ -50,6 +50,11 @@ describe('applyStanding', () => {
     expect(TIERS.trusted.delta).toBe(-35);
     expect(TIERS.restricted.delta).toBe(32);
   });
+  it('a hard blocklist match stays Critical even for a Trusted customer', () => {
+    const [tx] = applyStanding([scoredTx({ riskScore: 92, riskLevel: 'critical', watchHit: 'block' })], { C1: 'trusted' });
+    expect(tx.riskLevel).toBe('critical');
+    expect(tx.riskScore).toBeGreaterThanOrEqual(85);
+  });
 });
 
 describe('getCustomerSummary', () => {
